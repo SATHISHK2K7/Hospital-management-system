@@ -1,0 +1,46 @@
+#include<stdio.h>
+#include<stdlib.h>
+void main(){
+ FILE *hp;
+ int id;
+ printf("\nThe Patient ID:");
+ scanf("%d", &id);
+ if(id==101){
+ char c[1000];
+ hp=fopen("Patient101.txt","r");
+ while(fgets(c,1000,hp)!=NULL){
+ printf("%s",c);
+ }
+ }
+ else if(id==102){
+ char c[1000];
+ hp=fopen("Patient102.txt","r");
+ while(fgets(c,1000,hp)!=NULL){
+ printf("%s",c);
+ }
+ }
+ else if(id==103){
+ char c[1000];
+ hp=fopen("Patient103.txt","r");
+ while(fgets(c,1000,hp)!=NULL){
+ printf("%s",c);
+ }
+ }
+ else if(id==104){
+ char c[1000];
+hp=fopen("Patient104.txt","r");
+ while(fgets(c,1000,hp)!=NULL){
+ printf("%s",c);
+ }
+ }
+ else if(id==105){
+ char c[1000];
+ hp=fopen("Patient105.txt","r");
+ while(fgets(c,1000,hp)!=NULL){
+ printf("%s",c);
+ }
+ }
+ else{
+ printf("\nNo patient detail is found");
+ }
+}
